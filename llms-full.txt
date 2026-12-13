@@ -17,10 +17,20 @@
 
 ## Key pages
 - [Home](https://somonitor.ai/): Somonitor is an always-on social listening app: share of voice, conversation signals and crisis alerts, each traceable to real posts.
-- [Blog](https://somonitor.ai/blog/): ten articles
+- [Blog](https://somonitor.ai/blog/): twenty articles
 - [Brand guidelines](https://somonitor.ai/brand/)
 
 ## Articles
+- [Social listening vs social monitoring: what is the difference?](https://somonitor.ai/blog/social-listening-vs-social-monitoring/): Monitoring counts what is said about you. Listening explains why. The practical difference, when you need each, and how to move from one to the other.
+- [How to choose a social listening tool: a buyer's checklist](https://somonitor.ai/blog/choosing-a-social-listening-tool/): Searches for the best social listening tools keep rising. A practical checklist for comparing tools on coverage, meaning, evidence and the work your team will actually do.
+- [Brand reputation monitoring: what to watch beyond mentions](https://somonitor.ai/blog/brand-reputation-monitoring-beyond-mentions/): Reputation does not move with mention counts. Which signals show trust building or eroding, how to read them, and how to report reputation without vanity charts.
+- [AI Overviews and your brand: listening to what AI answers say](https://somonitor.ai/blog/ai-overviews-what-ai-answers-say-about-your-brand/): People now meet your brand through AI answers. How social conversation feeds those answers, how to check what they say, and what listening can do about it.
+- [Data breaches and AI tool leaks: listening through a trust crisis](https://somonitor.ai/blog/data-breach-trust-crisis-listening/): When customer data or an AI tool goes wrong, trust is the asset at risk. What to listen for in the first 72 hours, and how to know when trust is recovering.
+- [Brand impersonation and scams: what to monitor in Southeast Asia](https://somonitor.ai/blog/scam-and-impersonation-monitoring-sea/): Scammers borrow trusted brand names. How listening spots impersonation early, protects customers and gives fraud teams the evidence they need.
+- ["Is this AI?": listening to audience reactions to AI content](https://somonitor.ai/blog/ai-generated-content-audience-backlash/): Searches on how to remove or spot AI content are rising fast. What audiences object to in AI-generated content, what they accept, and how to listen before you post.
+- [KOL and influencer vetting with social listening](https://somonitor.ai/blog/kol-and-influencer-vetting-with-listening/): Interest in KOL agencies is rising in Singapore. How to use listening to choose creators whose audiences trust them, fit your brand and are not about to become a problem.
+- [Reading consumer behaviour trends from conversation, not surveys](https://somonitor.ai/blog/consumer-behaviour-trends-from-conversation/): Interest in understanding consumer behaviour is rising. How listening reveals behaviour shifts earlier than surveys, and how to tell a real trend from noise.
+- [Listening to marketplace conversation: memberships, sellers and shoppers](https://somonitor.ai/blog/marketplace-conversation-subscriptions-and-sellers/): E-commerce marketplaces generate huge public conversation about memberships, fees and sellers. What brands and sellers can learn by listening to it.
 - [Share of voice that means something: beyond mention counts](https://somonitor.ai/blog/share-of-voice-that-means-something/): Share of voice by mention count rewards noise. Here is how to measure share of conversation by theme, emotion and tension, with evidence you can check.
 - [Listening vs tracking: the ethics of hearing your audience](https://somonitor.ai/blog/listening-vs-tracking-ethics/): Audiences distrust brands that know them too well. Why listening beats tracking, plus a practical code for ethical social listening.
 - [Crisis early warning: reading the signals before they trend](https://somonitor.ai/blog/crisis-early-warning-signals/): Most social crises are visible hours or days before they trend. The signals to watch, a triage framework and how to avoid crying wolf.
@@ -51,6 +61,794 @@
 
 
 # Full articles
+
+
+# Social listening vs social monitoring: what is the difference?
+URL: https://somonitor.ai/blog/social-listening-vs-social-monitoring/ · Published 2026-12-13
+
+Social monitoring tracks mentions of your brand and responds to them one by one: a complaint here, a question there. Social listening reads the patterns across those mentions and the wider category to explain why people talk the way they do. Monitoring is reactive and post-level; listening is analytical and theme-level. Most teams need both, but only listening changes strategy.
+
+## Why are so many people asking this question now?
+
+Searches comparing social listening and social monitoring rose sharply on Google Trends in late 2026. The timing makes sense. Budgets are tight, every vendor claims to do both, and teams are being asked to justify tools that produce dashboards nobody reads. Knowing which job you are hiring a tool for is the first step to getting value from it.
+
+## What is the difference in practice?
+
+### Definitions
+
+- **Social monitoring:** watching for mentions of named things (your brand, products, campaign hashtags) and acting on individual posts.
+
+- **Social listening:** analysing conversation in aggregate, including posts that never name you, to understand themes, emotions and tensions.
+
+- **Unit of work:** monitoring works post by post; listening works theme by theme.
+
+- **Time horizon:** monitoring is about the next hour; listening is about the next quarter.
+
+A simple test: if the output is a reply, a ticket or an escalation, you are monitoring. If the output is a decision about positioning, product, creative or timing, you are listening.
+
+## When is monitoring enough?
+
+Monitoring is the right tool when the job is service and safety. Customer care teams need to see complaints quickly. Community managers need to answer questions. Communications teams need to know the moment a journalist or a large account mentions the brand. None of that requires theme analysis; it requires speed and good routing.
+
+## When do you need listening?
+
+You need listening when the question starts with "why" or "what next". Why did consideration drop after the price change? What do people actually mean when they call a category "overpriced"? Which concerns are growing in conversations that never mention any brand? Those answers live in patterns, not in single posts. They also live outside your own mentions: in competitor threads, community forums and the everyday language of the category.
+
+This is where Somonitor focuses. It groups conversation into concepts such as tones, emotions and tensions, using SOMIN's concept engine, and keeps every concept linked to the posts behind it. We explain why that traceability matters in [why every AI listening conclusion should be checkable](https://somonitor.ai/blog/checkable-ai-conclusions/).
+
+## What goes wrong when teams confuse the two?
+
+- **Monitoring reports presented as insight:** a chart of mention volume is shown to leadership as if it explained the market.
+
+- **Listening tools used for triage:** analysts are pulled into replying to posts and never get to the analysis.
+
+- **Keyword lists that only contain the brand name:** the team hears itself and misses the category.
+
+## A worked example
+
+A food delivery brand sees mentions spike after a fee change. Monitoring routes the angry posts to care, and the team answers them well. Listening, run across the whole category, shows something else: the anger is less about the fee and more about feeling misled, because the fee appeared late in checkout. Competitors that show fees early attract a different emotion, grudging acceptance. The strategic fix is not a discount. It is moving the fee earlier in the journey.
+
+> Monitoring tells you that people are upset. Listening tells you what to change so they stop being upset.
+
+## How do you move from monitoring to listening?
+
+- **Widen the query.** Add category terms, competitor names and the everyday words people use for the problem you solve.
+
+- **Tag meaning, not just mentions.** Group posts by theme and emotion so you can compare like with like.
+
+- **Set a weekly question.** Pick one business question each week and answer it from the conversation.
+
+- **Keep the evidence attached.** Every finding should link to posts a colleague can read.
+
+- **Separate the rotas.** Keep response work with care teams so analysts have time to think.
+
+For a practical rhythm, see [how to set up always-on social listening that people use](https://somonitor.ai/blog/always-on-listening-setup/).
+
+## Checklist: which one are you buying?
+
+- Does the tool cover posts that never mention you?
+
+- Can it group posts by theme and emotion, not only keyword?
+
+- Can you open the posts behind every chart?
+
+- Does it compare you with competitors on the same themes?
+
+- Who will act on the output, and how often?
+
+If most answers point to replies and alerts, you need monitoring. If they point to decisions, you need listening. Somonitor is built for the second job, with alerts for the first.
+
+## FAQ
+
+- **Is social listening the same as social media monitoring?** No. Monitoring tracks and responds to individual mentions. Listening analyses patterns across many conversations, including ones that do not mention you, to explain why people feel the way they do.
+- **Can one tool do both?** Many tools offer both, but the workflows differ. Make sure the listening side can group posts by theme and emotion and link every finding to its evidence.
+- **Which should a small team start with?** Start with monitoring for service needs, then add a weekly listening question. One well-answered question a week is worth more than a large dashboard nobody reads.
+
+
+# How to choose a social listening tool: a buyer's checklist
+URL: https://somonitor.ai/blog/choosing-a-social-listening-tool/ · Published 2026-12-13
+
+The best social listening tool is the one that answers your team's recurring questions with evidence you can check. Compare tools on five things: coverage of the platforms and languages your audience uses, how well they group posts by meaning, whether every finding links to its posts, how they compare you with competitors, and whether the output fits a weekly working rhythm.
+
+## Why is choosing a tool so hard?
+
+Google Trends shows steady growth in searches for the best social listening tools, and for free ones in particular. The demand is real, but most comparison lists rank tools by feature counts. Feature counts tell you little about whether a tool will change a single decision. A better approach starts with the decisions.
+
+## What questions should the tool answer?
+
+Write down the five questions your team asks every month. For example: what are people saying about our new range, which concerns are growing in the category, how do we compare with our main competitor on value, which communities are adopting us, and is anything brewing that could become a crisis. Then test every tool against those five questions with your own data, not the vendor's demo.
+
+## The checklist
+
+### 1. Coverage
+
+- Does it cover the platforms your audience actually uses, including regional ones?
+
+- Does it handle the languages and mixed-language posts common in Southeast Asia?
+
+- How far back does history go, and how quickly does new data arrive?
+
+### 2. Meaning
+
+- Can it group posts by theme, tone, emotion and tension, or only by keyword and sentiment?
+
+- Does it cope with sarcasm, slang and local expressions?
+
+Positive, negative and neutral are rarely enough. We explain why in [beyond sentiment](https://somonitor.ai/blog/beyond-sentiment-tones-emotions-tensions/).
+
+### 3. Evidence
+
+- Can you open the posts behind every chart in one click?
+
+- Are AI summaries footnoted to the posts they rely on?
+
+- Can you see how many distinct authors support a theme?
+
+### 4. Comparison
+
+- Can you compare brands on the same themes, not just total volume?
+
+- Does share of voice account for meaning, or only mentions?
+
+### 5. Workflow
+
+- Who will use it, and how often?
+
+- Can alerts be limited to what matters, so people do not mute them?
+
+- Can a busy marketer read the weekly output in five minutes?
+
+## Are free social listening tools worth it?
+
+Free tools are useful for learning what listening feels like and for monitoring a handful of keywords. They usually limit history, platforms and the number of posts you can analyse, and they rarely group by meaning. Use one for a month to discover which questions you care about. Then you will know what to pay for.
+
+## How should you run a trial?
+
+- **Use a real question.** Pick a live issue the team is debating.
+
+- **Run the same query in each tool.** Same dates, same competitors, same languages.
+
+- **Read the evidence.** Open twenty posts behind the headline finding. Are they relevant?
+
+- **Time the analyst.** How long from question to a defensible answer?
+
+- **Show the output to a stakeholder.** Did it change their view or their plan?
+
+> Judge a listening tool by the last decision it changed, not by the number of charts it can draw.
+
+## Where does Somonitor fit?
+
+Somonitor is an always-on listening app built for teams that need to compare themselves with competitors by meaning and prove what they found. It runs on SOMIN's concept engine, so every tone, emotion and tension links back to the posts that evidence it. It is not a replacement for a customer-care inbox. If you are still deciding which job you need, read [social listening vs social monitoring](https://somonitor.ai/blog/social-listening-vs-social-monitoring/) first.
+
+## A short scoring sheet
+
+- Coverage: platforms, languages, history (score 1 to 5).
+
+- Meaning: themes and emotions beyond sentiment (1 to 5).
+
+- Evidence: every finding traceable to posts (1 to 5).
+
+- Comparison: competitors on the same themes (1 to 5).
+
+- Workflow: weekly output people actually read (1 to 5).
+
+Weight evidence and workflow highest. A tool that is accurate but unused, or used but uncheckable, will not survive its first renewal.
+
+## FAQ
+
+- **What is the most important feature in a social listening tool?** The ability to trace every finding back to the posts behind it. Without that, nobody can check the insight, and trust in the tool erodes quickly.
+- **How long should a tool trial last?** Two to four weeks is usually enough if you test it on a live business question rather than a generic demo.
+- **Do we need a separate monitoring tool?** Often yes, for customer care. Listening and monitoring serve different jobs, and many teams run both.
+
+
+# Brand reputation monitoring: what to watch beyond mentions
+URL: https://somonitor.ai/blog/brand-reputation-monitoring-beyond-mentions/ · Published 2026-12-13
+
+Brand reputation monitoring is the ongoing reading of how trust in your brand is changing in public conversation. Mentions alone hide it. Watch four things instead: the emotions attached to your brand, who is speaking (customers, critics, communities or media), how far a theme spreads beyond its starting group, and how your brand compares with competitors on the same themes.
+
+## Why do mention counts mislead?
+
+Searches for brand reputation monitoring have been climbing on Google Trends. Many teams answer the need with a mention counter and a sentiment pie chart. That setup misses most of what matters. A brand can gain mentions while losing trust, for example when a giveaway drives volume while a quieter thread about broken promises grows underneath.
+
+## Which signals actually track reputation?
+
+### Emotion, not just sentiment
+
+Disappointment, embarrassment and betrayal predict different outcomes, even though all three score as "negative". Betrayal is the most dangerous for reputation because it implies a broken promise. See [beyond sentiment](https://somonitor.ai/blog/beyond-sentiment-tones-emotions-tensions/) for how to read these layers.
+
+### Who is speaking
+
+A complaint from a long-time customer carries different weight from a complaint by a competitor's fan. Watch whether loyal customers begin to sound like critics. That shift often comes before any change in sales.
+
+### Spread
+
+Reputation damage starts when a theme leaves its original community. A grievance inside a niche forum is a service issue. The same grievance repeated by parents' groups, finance creators and local news is a reputation issue.
+
+### Relative position
+
+Reputation is comparative. If the whole category is criticised for price, your brand's price complaints matter less than whether you are seen as worse or better than rivals on that theme.
+
+## How should you set up reputation monitoring?
+
+- **Define your promises.** List the three to five things your brand promises. Reputation is the gap between those promises and what people say.
+
+- **Build themes around each promise.** Track conversation about delivery, value, safety or service as themes, not keywords.
+
+- **Add the category.** Include competitors and unbranded category talk so you can see relative position.
+
+- **Set emotion thresholds.** Flag rising betrayal, embarrassment or fear around any promise.
+
+- **Review monthly with evidence.** Read a sample of posts for each moving theme before you report it.
+
+## What does a good reputation report look like?
+
+- One line per promise: stable, improving or eroding, with two example posts.
+
+- The one theme that moved most, and the community it moved in.
+
+- How you compare with your main competitor on the same promises.
+
+- What you recommend doing, and who owns it.
+
+> Reputation is not what people say about you most often. It is what they say when they decide whether to trust you.
+
+## A worked example
+
+A skincare brand sees steady mention volume and mostly positive sentiment. Theme-level reading tells a different story. Within the "safe for sensitive skin" promise, a small but growing cluster of posts from dermatology communities questions an ingredient. The emotion is worry, not anger, and it is spreading into parenting groups. The brand publishes clear ingredient information and invites a dermatologist to answer questions. The worry stabilises before it reaches mainstream media.
+
+## How does this connect to crisis early warning?
+
+Reputation monitoring is the slow, monthly read. Crisis early warning is the fast one, looking for sudden shifts. Both use the same signals at different speeds. Our guide to [crisis early warning](https://somonitor.ai/blog/crisis-early-warning-signals/) covers the fast side.
+
+## Checklist
+
+- Promises listed and turned into themes.
+
+- Emotions tracked per promise, beyond positive and negative.
+
+- Speaker types and spread visible.
+
+- Competitors compared on the same themes.
+
+- Every reported change backed by posts a colleague can read.
+
+## FAQ
+
+- **What is brand reputation monitoring?** It is the ongoing reading of how trust in a brand changes in public conversation, using emotions, speakers, spread and competitor comparison rather than mention counts alone.
+- **How often should we report on reputation?** Monthly works for most brands, with fast alerts for sudden shifts in between.
+- **Is sentiment analysis enough for reputation?** No. Sentiment groups very different emotions together. Betrayal, worry and disappointment need different responses.
+
+
+# AI Overviews and your brand: listening to what AI answers say
+URL: https://somonitor.ai/blog/ai-overviews-what-ai-answers-say-about-your-brand/ · Published 2026-12-13
+
+AI Overviews and assistant answers increasingly describe brands by summarising what people say about them online. If forums, reviews and social threads frame your brand around a complaint, AI answers can repeat that framing to people who never saw the original posts. Listening to the conversation these systems draw on is the most practical way to see what they will say and to fix the causes, not the symptoms.
+
+## Why does this matter now?
+
+In late 2026, Google Trends showed strong growth in searches about AI search visibility, and in Singapore a sharp rise in searches asking how to get rid of AI Overviews. People are noticing AI answers, sometimes with irritation, but they are still reading them. For many buyers, an AI summary is now the first description of your brand they see.
+
+## How do AI answers form a view of a brand?
+
+AI systems draw on what is published and discussed: reviews, forums, articles, comparison pages and social posts that are publicly available. When a theme is repeated widely, it becomes part of how the system describes you. That makes AI answers a lagging mirror of public conversation. We explored the wider shift in [generative AI is changing brand visibility](https://somonitor.ai/blog/generative-ai-brand-visibility-listening/).
+
+## What should you check?
+
+- **Ask the questions buyers ask.** "Is [brand] good for sensitive skin?", "[brand] vs [competitor]", "Is [brand] worth it?" Ask several AI assistants and note the answers.
+
+- **Extract the themes.** Which claims, praises and complaints appear in the answers?
+
+- **Match themes to conversation.** Use listening to find where each theme lives online, how big it is and which communities repeat it.
+
+- **Separate outdated from current.** Some complaints refer to problems you already fixed. Others are still live.
+
+- **Repeat monthly.** AI answers change as conversation changes.
+
+## What can you actually do about it?
+
+### Fix live problems first
+
+If AI answers repeat a complaint that is still true, no content strategy will fix it for long. Fix the product or service issue, then make sure the fix is visible.
+
+### Correct outdated narratives in public
+
+If a complaint refers to an old problem, publish clear, specific information about what changed, where people look: your help pages, product pages and the communities that raised it. Answer questions openly. Over time, newer conversation balances the older one.
+
+### Earn mentions in the places AI reads
+
+Credible third-party mentions, honest reviews and helpful community answers shape the conversation that AI systems summarise. Our sister agency [SNMRush](https://snmrush.com/) works on search, AI answers and mentions together; listening tells it where the conversation stands.
+
+> You cannot edit an AI answer. You can change the conversation it summarises.
+
+## A worked example
+
+A consumer electronics brand finds that assistants describe its earbuds as having "poor battery life". Listening shows the theme comes mostly from posts about the first model, released two years ago. Current conversation is positive about battery. The brand updates its product pages with clear battery figures for each generation, responds in the forum threads that still rank, and encourages reviewers to compare generations. Within a few months, answers begin to separate the models.
+
+## What should you avoid?
+
+- Flooding the web with thin content written for AI systems rather than people.
+
+- Posting fake reviews or astroturfing communities. It is unethical and it usually backfires.
+
+- Treating one AI answer as the whole picture. Check several assistants and several phrasings.
+
+## Checklist
+
+- A monthly list of buyer questions asked to several AI assistants.
+
+- Each recurring claim matched to the conversation behind it.
+
+- Live problems routed to the teams that can fix them.
+
+- Outdated narratives answered with clear public information.
+
+- Evidence for every claim kept, so the team can check progress.
+
+## FAQ
+
+- **Can we remove our brand from AI Overviews?** Not directly. AI answers reflect public information and conversation. The practical path is fixing real issues and making accurate, helpful information visible where people discuss your brand.
+- **How often do AI answers about a brand change?** They change as the underlying conversation and published information change. Checking monthly is a sensible rhythm for most brands.
+- **Does social listening help with AI search visibility?** Yes. Listening shows which themes dominate the conversation that AI systems summarise, so you can address causes rather than guess.
+
+
+# Data breaches and AI tool leaks: listening through a trust crisis
+URL: https://somonitor.ai/blog/data-breach-trust-crisis-listening/ · Published 2026-12-13
+
+In a data breach or AI tool incident, the conversation moves through recognisable stages: confusion, fear for personal safety, anger at the response, then either acceptance or lasting distrust. Listening in the first 72 hours shows which stage people are in and what they need to hear. Recovery is visible when questions shift from "am I affected?" to "what changed?".
+
+## Why is this a live concern?
+
+Through late 2026, Singapore's Google Trends lists were full of security terms: hackers, zero-day vulnerabilities, anti-scam measures, and searches linking well-known brands to AI tools and data incidents. Customers now connect AI adoption with privacy risk. When something goes wrong, the conversation moves fast and it is personal.
+
+## What do people feel first?
+
+The first reaction is rarely anger at the brand. It is confusion and fear: "Was my data in it?", "Do I need to change my password?", "Is this message about it a scam?" Brands that answer those practical questions quickly tend to face less anger later. Brands that issue a carefully lawyered statement and go quiet often turn fear into a sense of betrayal.
+
+## What should you listen for in the first 72 hours?
+
+- **Unanswered questions.** Group the questions people are asking. Each one is a gap in your communication.
+
+- **Misinformation.** Rumours about scope, causes or compensation spread quickly. Note which ones are gaining ground.
+
+- **Scam spillover.** Fraudsters often exploit incidents with fake "verification" messages. Watch for posts about suspicious messages using your name.
+
+- **Emotion shift.** Track whether fear is turning into anger at the response, which is the point where the crisis becomes about you.
+
+- **Spread.** Note when the story moves from tech communities to parents' groups, local forums and mainstream news.
+
+Our guide to [crisis early warning](https://somonitor.ai/blog/crisis-early-warning-signals/) explains how to set thresholds for these shifts.
+
+## What should the response include?
+
+- Plain answers to the top questions, updated as you learn more.
+
+- A clear way for people to check whether they are affected.
+
+- Specific advice on scam messages, including what you will never ask for.
+
+- What you are changing, stated concretely, once you know.
+
+Legal and security teams lead on facts. Listening helps them see which facts people need most urgently.
+
+## What about incidents involving AI tools?
+
+AI incidents add a layer. People worry about where their data went, whether it trained a model, and whether staff were using tools without permission. Conversation often turns into a wider debate about the brand's attitude to AI. Listen for that shift: it calls for a clear statement of your AI principles, not just an incident update.
+
+> In a trust crisis, the questions people ask are your communication plan, written for you.
+
+## How do you know trust is recovering?
+
+- Questions move from "am I affected?" to "what has changed?"
+
+- Emotion moves from fear and anger towards caution or acceptance.
+
+- Loyal customers start defending the brand's response.
+
+- The incident appears less often in conversation about unrelated topics.
+
+## A worked example
+
+A retailer discloses that a third-party tool exposed customer emails. Listening in the first day shows the dominant question is whether payment details were included, plus a wave of posts about fake refund messages. The retailer adds a clear line, payment data not involved, to its updates and posts examples of the fake messages. Within two days, fear drops and the most shared posts are the scam warnings, not criticism.
+
+## Checklist
+
+- Incident queries ready in advance: brand name plus breach, leak, hack, scam and AI terms.
+
+- Question clustering set up for the first 72 hours.
+
+- Scam-message monitoring connected to your fraud team.
+
+- Emotion tracking to spot fear turning into anger.
+
+- Recovery signals agreed before you need them.
+
+Related: [brand impersonation and scam monitoring](https://somonitor.ai/blog/scam-and-impersonation-monitoring-sea/).
+
+## FAQ
+
+- **What should we monitor first after a data incident?** The questions people are asking. Group them and answer the most common ones quickly and plainly.
+- **How long does a trust crisis last online?** It varies, but the first 72 hours usually decide whether fear turns into lasting anger at the brand's response.
+- **Can listening identify scam messages using our brand?** It can surface public posts where people share or report suspicious messages, which helps fraud and communications teams warn customers quickly.
+
+
+# Brand impersonation and scams: what to monitor in Southeast Asia
+URL: https://somonitor.ai/blog/scam-and-impersonation-monitoring-sea/ · Published 2026-12-13
+
+Brand impersonation scams use your name, logo or tone to deceive your customers through fake accounts, ads, messages and websites. Listening helps by surfacing the posts where people report or ask about suspicious messages, often before formal reports reach you. Spotting a scam pattern early lets you warn customers, support takedowns and protect trust you did nothing to lose.
+
+## Why does this matter so much in the region?
+
+Anti-scam measures have been a major public topic in Singapore, and searches for security terms such as SIM binding spiked in Google Trends in late 2026. Scams are a daily concern across Southeast Asia. For brands, the risk is indirect but real: when a scam uses your name, victims often blame you, and others become wary of your genuine messages.
+
+## What does impersonation look like?
+
+- **Fake social accounts:** profiles copying your name and logo, offering prizes or support.
+
+- **Fake customer service:** accounts replying to complaints with a "helpline" link.
+
+- **Messaging scams:** texts or chat messages about deliveries, refunds or account problems.
+
+- **Copycat ads and sites:** look-alike pages offering deep discounts.
+
+- **Job and investment scams:** offers that borrow a well-known brand to seem legitimate.
+
+## What signals should you listen for?
+
+- **"Is this real?" questions.** People asking whether a message or offer from your brand is genuine.
+
+- **Warnings from customers.** Posts sharing screenshots of suspicious messages.
+
+- **Replies to your complaints.** Unfamiliar accounts responding to customers who tag you.
+
+- **Too-good offers.** Discussion of discounts or giveaways you never ran.
+
+- **Victim posts.** People describing losses and naming your brand.
+
+Each signal is a cluster to watch, not a single post. A sudden rise in "is this real?" questions is often the earliest sign of a new campaign by scammers.
+
+## How should brands respond?
+
+- Publish a clear page listing your official channels and what you will never ask for.
+
+- Pin warnings on your social profiles when a pattern appears.
+
+- Report fake accounts and ads to the platforms with evidence.
+
+- Share patterns with your fraud and security teams and, where appropriate, the authorities.
+
+- Reply to worried customers with empathy, not defensiveness.
+
+> A scam that uses your name is a brand problem, whoever is to blame.
+
+## How does this differ from crisis listening?
+
+Scam monitoring is continuous and pattern-driven. Most scams start small and spread through messaging apps, where brands cannot see them directly. Public posts asking about them are the visible tip. Crisis listening, covered in [listening through a trust crisis](https://somonitor.ai/blog/data-breach-trust-crisis-listening/), is triggered by a specific event. The two overlap when scammers exploit an incident.
+
+## A worked example
+
+A telco notices a cluster of posts asking whether a "loyalty points expiry" message is genuine. The posts share screenshots with a link to a look-alike site. Within hours the telco posts a warning with the screenshot marked as fake, reports the domain and briefs its care team. The next day, most posts about the message are people sharing the warning, not asking about it.
+
+## What about ethics?
+
+Scam monitoring should focus on public posts and patterns, not on tracking individuals. Victims deserve care and privacy. See [listening vs tracking](https://somonitor.ai/blog/listening-vs-tracking-ethics/) for the principles we follow.
+
+## Checklist
+
+- Queries for your brand plus scam, fake, real, legit, refund and prize terms.
+
+- Alerts on rises in "is this real?" questions.
+
+- A published official-channels page.
+
+- A route to fraud and security teams.
+
+- Response templates that warn without blaming victims.
+
+## FAQ
+
+- **Can social listening detect scams on messaging apps?** Not directly, because private messages are not public. It detects public posts where people ask about or report those messages, which is often the earliest visible sign.
+- **Who should own scam monitoring?** Usually a partnership between communications, customer care and fraud or security teams, with clear handovers.
+- **Does responding publicly to scams draw more attention to them?** Clear warnings usually protect more people than they alarm. Keep them factual and show what genuine messages look like.
+
+
+# "Is this AI?": listening to audience reactions to AI content
+URL: https://somonitor.ai/blog/ai-generated-content-audience-backlash/ · Published 2026-12-13
+
+Audience reactions to AI-generated content are mixed rather than uniformly hostile. People tend to accept AI used openly for utility, and push back when it feels deceptive, generic or careless with real people's work and likeness. Listening to how your own audience talks about AI, before and after you post, shows where the line sits for them.
+
+## What are the search trends telling us?
+
+Google Trends in late 2026 showed steep rises in searches about removing AI content from Instagram feeds, detecting AI content and making AI writing sound more human. Two groups are behind those searches: audiences who want less AI in their feeds, and creators who want their AI-assisted work to feel less machine-made. Both tell brands something about where attention and patience are wearing thin.
+
+## What do audiences object to?
+
+- **Deception:** AI images or voices presented as real people, places or customers.
+
+- **Sameness:** content that looks and sounds like everything else in the feed.
+
+- **Carelessness:** visible errors such as odd hands, wrong text or invented facts.
+
+- **Displacement:** brands seen to replace artists, writers or local talent with AI to save money.
+
+## What do they accept?
+
+- AI used openly for utility: translation, summaries, accessibility, search.
+
+- Playful or clearly stylised work that does not pretend to be real.
+
+- Behind-the-scenes use that improves the product or service.
+
+The line differs by category and community. A gaming audience may enjoy AI experiments that a craft or luxury audience finds cheap.
+
+## How do you listen for this?
+
+- **Track AI talk in your category.** How do people describe AI content from your competitors? Which words do they use: "lazy", "creepy", "clever", "useful"?
+
+- **Read comments on AI posts.** Look past the count of comments to the emotions in them.
+
+- **Watch your own creative.** After you post, check whether discussion is about the message or about whether it is AI.
+
+- **Find the community line.** Note which communities are relaxed and which are sensitive.
+
+Somonitor reads these reactions as tones and emotions, which separates playful scepticism from real anger. Our [guide to tones, emotions and tensions](https://somonitor.ai/blog/beyond-sentiment-tones-emotions-tensions/) explains the difference.
+
+> When the comments are about whether it is AI, the campaign has stopped being about you.
+
+## A worked example
+
+A travel brand plans an AI-generated campaign of "real traveller stories". Listening across travel communities shows strong irritation at AI images presented as real destinations. The brand switches to real traveller photos, uses AI only to translate the stories into five languages, and says so. Conversation about the campaign centres on the destinations, and the translation is mentioned positively.
+
+## What should brands do?
+
+- Be open about AI use where it affects what people see or believe.
+
+- Never present AI people as real customers or employees.
+
+- Use AI to make work better, not merely cheaper.
+
+- Edit hard. Our sister consultancy [GPT3 Marketing](https://gpt3.marketing/) writes about why AI drafts need human editing.
+
+- Listen after posting, and change course if the conversation shifts to the AI itself.
+
+## Checklist
+
+- Category conversation about AI content reviewed before launch.
+
+- Disclosure decided in advance.
+
+- Post-launch listening for "is this AI?" themes.
+
+- Emotion read separately from volume.
+
+- A plan to adjust if the backlash grows.
+
+## FAQ
+
+- **Do audiences dislike all AI-generated content?** No. Reactions depend on honesty, quality and context. Open, useful AI is widely accepted; deceptive or generic AI is not.
+- **Should brands label AI-generated content?** Where AI affects what people see or believe, especially images of people or places, clear disclosure protects trust.
+- **How can we test reactions before launching?** Listen to how your category and community already talk about AI content, then test small and read the comments for emotion, not just volume.
+
+
+# KOL and influencer vetting with social listening
+URL: https://somonitor.ai/blog/kol-and-influencer-vetting-with-listening/ · Published 2026-12-13
+
+Vetting a KOL or influencer with social listening means checking what their audience says, not just how big it is. Look at whether followers trust the creator's recommendations, which topics they engage with, how the creator handled past brand deals, and whether any controversy is building. Conversation reveals fit and risk that follower counts and engagement rates hide.
+
+## Why is this question growing?
+
+In Singapore, searches for KOL marketing agencies broke out on Google Trends in late 2026, and global searches for influencer marketing strategy and platforms kept rising. Budgets are moving to creators, and so is scrutiny. A poor match wastes money; a creator scandal can drag a brand into a story it did not write.
+
+## What do follower metrics miss?
+
+- **Trust:** whether followers act on recommendations or mock them.
+
+- **Relevance:** whether the audience cares about your category at all.
+
+- **Sponsorship fatigue:** whether the audience has tired of the creator's ads.
+
+- **Brewing issues:** criticism growing in communities the creator does not see.
+
+## What should you listen for?
+
+### Audience voice
+
+Read comments and discussions about the creator across platforms. Do people say "bought this because of you" or "another ad"? Are the comments about the creator's life or about the products they mention?
+
+### Category fit
+
+Check whether the creator's audience already talks about your category. A beauty creator whose followers discuss skincare in depth is a better fit than one whose followers mainly discuss fashion hauls, even with similar numbers.
+
+### Past partnerships
+
+Look at the conversation around previous brand deals. Did they feel natural? Were there complaints about undisclosed ads or products that did not match the creator's values?
+
+### Risk signals
+
+Search for criticism, disputes and controversies, especially in communities outside the creator's own following. Rising criticism in forums or other creators' comment sections is an early warning.
+
+## How should micro and niche creators be judged?
+
+Smaller creators often have more trusted and more specific communities. Listening helps you find them, because they come up in conversations about your category even when they do not rank in influencer databases. Our piece on [niche fandoms](https://somonitor.ai/blog/niche-fandoms-listening/) covers how small communities set the tone.
+
+> The right creator is the one whose audience already talks about the problem you solve.
+
+## A worked example
+
+A fintech app shortlists three finance creators with similar reach. Listening shows that one creator's audience frequently challenges product recommendations and calls them "paid opinions". Another's followers ask detailed follow-up questions and share their own results. A third is facing growing criticism in an investing forum about an earlier sponsored product. The app chooses the second creator and agrees a format built around answering followers' questions.
+
+## How should agencies use this?
+
+For agencies, listening gives a defensible reason for creator recommendations. Show the client the conversation, not just the media kit. It also helps brief creators: you can tell them what their audience already asks about your category, which makes content feel natural.
+
+## What about ethics?
+
+Vetting should use public conversation and stay focused on professional fit and public conduct. Avoid digging into creators' private lives. See [listening vs tracking](https://somonitor.ai/blog/listening-vs-tracking-ethics/).
+
+## Checklist
+
+- Audience trust read from comments, not inferred from engagement rate.
+
+- Category conversation present in the creator's community.
+
+- Past partnerships reviewed for fit and disclosure.
+
+- Criticism outside the creator's own following checked.
+
+- Findings shared with the client, with example posts.
+
+## FAQ
+
+- **What is a KOL?** A key opinion leader is a person whose views influence a community, often a creator, expert or public figure. In Asia the term is common for influencers used in marketing.
+- **Is engagement rate a good measure of influencer quality?** It helps, but it does not show trust or relevance. Reading what the audience says gives a much better picture.
+- **How far back should vetting go?** Look at at least the past year of conversation, including previous brand partnerships, plus any recent criticism outside the creator's own channels.
+
+
+# Reading consumer behaviour trends from conversation, not surveys
+URL: https://somonitor.ai/blog/consumer-behaviour-trends-from-conversation/ · Published 2026-12-13
+
+Conversation shows consumer behaviour changing before surveys can measure it, because people talk about new habits, workarounds and frustrations as they adopt them. To read trends from conversation, look for sustained growth across several communities, a clear underlying tension, and repeated description of new behaviour rather than mere opinion. Then confirm with sales, search or survey data.
+
+## Why are teams looking for new ways to read behaviour?
+
+Google Trends shows rising interest in understanding consumer behaviour and consumer behaviour trends. Budgets are tight and markets are moving quickly. Annual surveys arrive too late and often measure what people think they do rather than what they actually do.
+
+## What can conversation show that surveys cannot?
+
+- **Behaviour in people's own words:** "I switched to buying in bulk", "I cancelled my subscription", "I only shop on payday now".
+
+- **The reasons behind it:** tensions such as wanting quality but fearing waste.
+
+- **Workarounds:** hacks and substitutes people invent when products do not fit their lives.
+
+- **Early adopters:** communities trying new behaviours before the mainstream.
+
+## How do you tell a trend from noise?
+
+- **Duration:** has the theme grown steadily for at least several weeks, rather than spiking once?
+
+- **Breadth:** does it appear in more than one community, from many authors?
+
+- **Behaviour, not opinion:** are people describing what they did, not just what they think?
+
+- **Tension:** can you name the need or conflict driving it?
+
+- **Corroboration:** does search interest, sales or another source point the same way?
+
+Trends that pass all five deserve action. Trends that pass two deserve watching.
+
+## Which shifts are worth watching now?
+
+The specific trends depend on your category. In our listening across Southeast Asia, common themes include value-seeking without trading down on quality, growing scepticism about subscriptions, and more questions about whether content and products are made with AI. Search data supports some of these: in Singapore, Google Trends recorded a sharp rise in searches about cancelling a marketplace membership in late 2026. Your category will have its own version.
+
+> A trend is a new behaviour with a reason behind it. Without the reason, it is just a spike.
+
+## A worked example
+
+A home appliances brand notices steady growth in posts about running appliances at off-peak hours. The posts come from parents' groups, finance communities and condo forums, and people describe what they now do, not what they plan. The tension: wanting comfort while controlling utility bills. Search interest in related terms is also rising. The brand adds scheduling features to its marketing and builds content on saving energy without sacrificing comfort.
+
+## How do personas and tensions help?
+
+Grouping people by the tensions they share often explains behaviour better than demographics. Our sister consultancy [Mindfuse](https://mindfuse.sg/) works on personas and tensions in Southeast Asian audiences, and our own piece on [segmenting Gen Z by conversation](https://somonitor.ai/blog/gen-z-segmentation-by-conversation/) shows the approach in practice.
+
+## What should you avoid?
+
+- Calling a trend from one viral post.
+
+- Ignoring communities that do not use your brand's vocabulary.
+
+- Assuming that loud groups represent everyone.
+
+- Reporting a trend without the posts that show it.
+
+## Checklist
+
+- Theme growth checked over weeks, not days.
+
+- Breadth across communities and authors confirmed.
+
+- Behaviour separated from opinion.
+
+- Underlying tension named.
+
+- At least one other data source consulted.
+
+## FAQ
+
+- **Can social listening replace consumer surveys?** No, but it complements them. Listening shows emerging behaviour and reasons early; surveys help measure how widespread they are.
+- **How long should a theme grow before we call it a trend?** Several weeks of steady growth across more than one community is a sensible minimum, ideally confirmed by another data source.
+- **What is a consumer tension?** A conflict between two things people want, such as quality and saving money. Tensions often explain why behaviour changes.
+
+
+# Listening to marketplace conversation: memberships, sellers and shoppers
+URL: https://somonitor.ai/blog/marketplace-conversation-subscriptions-and-sellers/ · Published 2026-12-13
+
+Marketplace conversation is the public talk about online marketplaces: memberships, fees, deliveries, sellers and deals. Listening to it shows brands and sellers where shoppers feel well served and where they feel trapped or misled. The most useful signals are rising questions, comparisons between sellers, and emotions around fees and subscriptions.
+
+## What did the search data show?
+
+In Singapore, Google Trends in late 2026 recorded a very large rise in searches about how to cancel a marketplace membership, alongside breakout interest in seller programmes and growing searches for seller tools on social commerce platforms. Shoppers and sellers are both looking for answers, and much of their discussion happens in public forums and comment threads.
+
+## Why should brands listen to marketplace talk?
+
+- **Purchase moments:** marketplaces are where intent turns into action, so the conversation is close to revenue.
+
+- **Comparison:** shoppers compare brands, sellers and prices openly.
+
+- **Friction:** complaints about delivery, returns and fees reveal what puts people off.
+
+- **Counterfeits:** questions about authenticity point to grey-market or fake sellers using your brand.
+
+## What signals matter most?
+
+### Subscription and fee sentiment
+
+When people search for how to cancel a membership, the conversation that follows often explains why: unexpected renewals, benefits that did not match expectations, or simple budget pressure. Brands that run their own memberships can learn from this. Feeling trapped is a powerful negative emotion, and it attaches to the brand, not just the platform.
+
+### Seller comparisons
+
+Shoppers discuss which stores are trustworthy, which ship quickly and which sell genuine items. If you sell through marketplaces, listen for how your official store is compared with resellers.
+
+### Live and social commerce
+
+Comments on live-selling streams and short videos show what convinces people in the moment: demonstrations, honest answers, or price drops. They also show what annoys them.
+
+## How should you set it up?
+
+- **Add marketplace terms to your queries:** platform names, "official store", "authentic", "fake", "refund", "cancel".
+
+- **Track your category, not only your brand.** Shoppers often describe products without naming them.
+
+- **Separate platform issues from brand issues.** A delivery complaint may be about the courier, not you.
+
+- **Watch seasonal peaks.** Big sale days create bursts of conversation about stock, prices and delivery.
+
+> The most honest product reviews are often written as complaints about delivery.
+
+## A worked example
+
+A personal care brand sells through its official marketplace store and through resellers. Listening shows a growing cluster of posts asking whether reseller products are genuine, with photos of different packaging. The brand publishes a simple guide to spotting genuine packaging, highlights its official store, and reports suspicious listings. Questions about authenticity fall, and posts recommending the official store rise.
+
+## What about trust?
+
+Marketplace conversation is full of fake reviews and promotional posts. Read the evidence and check how many distinct authors support a theme. Our guide on [checkable conclusions](https://somonitor.ai/blog/checkable-ai-conclusions/) explains why that matters, and [scam monitoring](https://somonitor.ai/blog/scam-and-impersonation-monitoring-sea/) covers fraudulent sellers.
+
+## Checklist
+
+- Marketplace and social commerce terms included in your listening.
+
+- Membership and fee emotions tracked, especially "trapped" and "misled".
+
+- Official store compared with resellers.
+
+- Authenticity questions routed to brand protection.
+
+- Sale-day peaks reviewed afterwards.
+
+## FAQ
+
+- **Can listening cover marketplace reviews?** It can cover public conversation about marketplaces and, depending on sources, public reviews. Always check which sources a tool includes.
+- **Why do subscription complaints matter to brands?** Feeling trapped by a subscription creates lasting negative emotion. Brands with their own memberships can learn from marketplace experiences.
+- **How do we spot counterfeit sellers through listening?** Watch for questions about authenticity, packaging differences and unusually low prices, then route patterns to your brand protection team.
 
 
 # Share of voice that means something: beyond mention counts
