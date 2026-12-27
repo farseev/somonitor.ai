@@ -400,6 +400,44 @@ def rewrite_link(v, en_dir, out_dir, ctx):
     return r + q + frag
 
 
+def root_link(v, page_dir):
+    """Relative (or .../index.html) internal link on the page at page_dir -> root-relative clean URL.
+
+    Relative links break as soon as a page is opened at a URL without its trailing slash (crawlers,
+    translation proxies, link previews): "../<slug>/" then resolves to /<slug>/ instead of /blog/<slug>/.
+    Root-relative links resolve the same way from every URL and match the canonical (no index.html)."""
+    if not v or re.match(r"^(?:[a-zA-Z][a-zA-Z0-9+.-]*:|//|#|\?)", v):
+        return v
+    m = re.match(r"^([^?#]*)(.*)$", v, re.S)
+    path, tail = m.group(1), m.group(2)
+    absp = posixpath.normpath(posixpath.join(page_dir, path))
+    if absp.endswith("/index.html"):
+        absp = absp[: -len("index.html")]
+    elif absp != "/" and (path.endswith("/") or path in (".", "..") or path.endswith("/..") or is_page_dir(absp + "/")):
+        absp += "/"
+    return absp + tail
+
+
+def root_links(doc, page_dir):
+    """Apply root_link to every href/src outside scripts, and to '../x' paths inside inline scripts."""
+    def tag(m):
+        return re.sub(r'(\s(?:href|src)=")([^"]*)(")', lambda a: a.group(1) + root_link(a.group(2), page_dir) + a.group(3), m.group(0))
+
+    out = []
+    for i, part in enumerate(re.split(r"(<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>|<!--.*?-->)", doc, flags=re.S | re.I)):
+        if i % 2 == 0:
+            out.append(re.sub(r"<[a-zA-Z][^>]*>", tag, part))
+        elif re.match(r"<script\b", part, re.I):
+            head, body = re.match(r"(<script\b[^>]*>)(.*)$", part, re.S | re.I).groups()
+            if "ld+json" not in head:
+                body = re.sub(r"""(['"])(\.\.?/[^'"\s]*)\1""",
+                              lambda m: m.group(1) + root_link(m.group(2), page_dir) + m.group(1), body)
+            out.append(tag(re.match(r".*", head, re.S)) + body)
+        else:
+            out.append(part)
+    return "".join(out)
+
+
 class Ctx:
     def __init__(self, code, avail):
         self.code, self.avail = code, avail
@@ -524,7 +562,7 @@ def render(doc, en_rel, code, tm, avail, clusters, shipped):
         out = "".join(res)
     out = head_fixups(out, code, en_path, out_path, clusters.get(en_path, ["en"]))
     out = out.replace(SW_START + SW_END, SW_START + switcher(code, en_path, out_path, clusters, shipped) + SW_END)
-    return out, missing
+    return root_links(out, out_path), missing
 
 
 def ld_transform(d, ld_map, ctx, tag, skip=False):
@@ -753,6 +791,19 @@ def cmd_build():
             else:
                 write(dest, out)
             written.append(lang_path(c, en_path))
+    for x in EXCLUDE:                      # English-only pages are not rendered above
+        for p in glob.glob(os.path.join(ROOT, x, "**", "index.html"), recursive=True):
+            rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
+            doc = read(p)
+            new = root_links(doc, page_path(rel))
+            if new != doc:
+                write(p, new)
+    p404 = os.path.join(ROOT, "404.html")
+    if os.path.exists(p404):
+        doc = read(p404)
+        new = root_links(doc, "/")
+        if new != doc:
+            write(p404, new)
     stale = []
     for c in CODES[1:]:
         for f in glob.glob(os.path.join(ROOT, c, "**", "index.html"), recursive=True):

@@ -2,7 +2,7 @@
 
 Static site, no build step. Upload the folder contents to the web root of https://somonitor.ai/ (any static host: Netlify, Cloudflare Pages, Vercel, S3, nginx).
 
-- Pages use relative links, so it also previews by opening index.html locally.
+- Internal links are root-relative clean URLs (`/blog/<slug>/`), never `../` or `index.html`: `tools/i18n.py build` rewrites them and `tools/check_site.py` fails on any that slip through. Preview locally with `python3 -m http.server` from this folder.
 - Pretty URLs (/blog/<slug>/) resolve to index.html files; canonical tags, sitemap.xml and feed.xml use the https://somonitor.ai/ form.
 - AI/answer-engine files: robots.txt (AI crawlers allowed), llms.txt, llms-full.txt, JSON-LD on every page (Organization, WebSite, FAQPage, BlogPosting, BreadcrumbList).
 - Set 404.html as the host's error page.

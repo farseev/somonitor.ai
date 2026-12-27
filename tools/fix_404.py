@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Add (or refresh) a redirect in 404.html that rescues broken blog URLs.
 
-Why: related-article links are relative ("../<slug>/index.html"). When a blog page is
-opened at a URL without its trailing slash (translation proxies, link previews, some
-crawlers), those links resolve to /<lang>/<slug>/ instead of /<lang>/blog/<slug>/ and
-the visitor lands on the 404 page. This script embeds the site's current blog slugs and
-language codes in 404.html, and sends such visitors to the right article before GA4
-records a 404 page view.
+Why: until 27 Dec 2026 internal links were relative ("../<slug>/index.html"). When a blog page
+was opened at a URL without its trailing slash (crawlers, translation proxies, link previews),
+those links resolved to /<lang>/<slug>/ instead of /<lang>/blog/<slug>/ and hit the 404 page.
+Links are now root-relative (tools/i18n.py build), but the broken URLs are still in crawlers'
+queues and other people's caches. This script embeds the site's current blog slugs and language
+codes in 404.html, and sends such visitors to the right article before GA4 records a 404 view.
 
 Run from the site root after adding or renaming articles:  python3 tools/fix_404.py
 """

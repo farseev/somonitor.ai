@@ -7,6 +7,8 @@ Checks every *.html page in the repo:
   - hreflang (when present): every target exists, the cluster includes self and x-default, <html lang>
     matches the page's own entry, and the cluster is identical (reciprocal) on every page it lists
   - dir="rtl" on Arabic pages
+  - internal href/src are root-relative and never end in index.html (relative links 404 when a page is
+    opened without its trailing slash; `tools/i18n.py build` rewrites them)
   - every internal href/src resolves to a file (and #anchors to an id on the target page)
   - sitemap.xml and every sitemap-*.xml parse as XML and every <loc> exists on disk
 Exit code 1 on any error.
@@ -121,6 +123,10 @@ def main():
                 continue
             path, _, frag = u.partition("#")
             path = path.split("?", 1)[0]
+            if path and not path.startswith("/"):
+                err(f, "relative link %s (use a root-relative one)" % u)
+            elif path.endswith("/index.html"):
+                err(f, "link to index.html instead of the clean URL: %s" % u)
             if path == "":
                 tgt = f
             elif path.startswith("/"):
